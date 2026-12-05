@@ -7,7 +7,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-DB = Path.home() / "agent_workspace" / "neuromusic.db"
+DB = Path(__file__).parent / "neuromusic.db"
 st.set_page_config(page_title="NeuroMusic", layout="wide")
 
 if not DB.exists():
